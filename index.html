@@ -9,17 +9,273 @@
 <div class="topline">WIREFRAME PROTOTYPE · MOCK DATA / ข้อมูลจำลองเพื่อออกแบบเว็บไซต์</div>
 <header class="header"><div class="wrap nav"><a class="brand" href="#home"><div class="logo">LOGO</div><div><b>EVENT RENTAL</b><small>EQUIPMENT & EVENTS</small></div></a><nav class="links" id="nav"><a href="#home">หน้าแรก</a><a href="#categories">หมวดอุปกรณ์</a><a href="#catalog">แคตตาล็อก</a><a href="#packages">แพ็กเกจงาน</a><a href="#portfolio">ผลงาน</a><a href="#contact">ติดต่อเรา</a></nav><div class="nav-actions"><button class="btn primary" id="openQuote">รายการเช่า <span class="counter" id="quoteCount">0</span></button><button class="btn menu" id="menu" aria-label="เปิดเมนู" aria-expanded="false">☰</button></div></div></header>
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><span class="eyebrow">01 / HERO BANNER</span><h1 id="heroTitle">ทุกอุปกรณ์<br>สำหรับทุกงานอีเวนต์</h1><p id="heroDesc">บริการให้เช่าอุปกรณ์จัดงาน เฟอร์นิเจอร์ เวที ระบบแสงเสียง และโครงสร้าง พร้อมแพ็กเกจครบชุดสำหรับงานทุกประเภท</p><div class="actions"><a class="btn primary" href="#categories">เลือกอุปกรณ์เช่า →</a><a class="btn" href="#packages">ดูแพ็กเกจงาน</a></div></div><div><div class="placeholder hero-img" id="heroImage"></div><div class="slide-meta"><div class="dots" id="heroDots"></div><div><button class="arrow" id="heroPrev" aria-label="สไลด์ก่อนหน้า">‹</button> <button class="arrow" id="heroNext" aria-label="สไลด์ถัดไป">›</button></div></div></div></div></section>
-<section id="categories" class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">02 / EQUIPMENT CATEGORY</span><h2>เลือกตามหมวดอุปกรณ์</h2><p>จัดกลุ่มตามประเภทอุปกรณ์ เพื่อค้นหาสิ่งที่ต้องการได้ง่าย</p></div><a class="btn" href="#catalog" id="allCategory">ดูอุปกรณ์ทั้งหมด →</a></div><div id="categoryGrid" class="catgrid"></div></div></section>
-<section id="catalog" class="section alt"><div class="wrap"><div class="section-head"><div><span class="eyebrow">03 / RENTAL CATALOG</span><h2>แคตตาล็อกอุปกรณ์เช่า</h2><p>ค้นหาอุปกรณ์ เลือกจำนวน และเพิ่มรายการเพื่อขอใบเสนอราคา</p></div><span class="subtle">ราคาตัวอย่าง / วัน</span></div><div class="toolbar"><div class="filters" id="catalogFilters"></div><div class="search"><input id="search" type="search" placeholder="ค้นหาชื่ออุปกรณ์..." aria-label="ค้นหาอุปกรณ์"><select id="sort" aria-label="เรียงลำดับ"><option value="default">เรียงตามแนะนำ</option><option value="asc">ราคา ต่ำ → สูง</option><option value="desc">ราคา สูง → ต่ำ</option></select></div></div><p class="countline" id="productCount" aria-live="polite"></p><div class="catalog-grid" id="productGrid"></div></div></section>
-<section id="packages" class="section"><div class="wrap"><div class="section-head"><div><span class="eyebrow">04 / EVENT PACKAGES</span><h2>แพ็กเกจตามประเภทงานอีเวนต์</h2><p>เลือกชุดอุปกรณ์ที่จัดไว้สำหรับงานแต่ละประเภท ปรับเพิ่มรายการได้</p></div><a class="btn" href="#contact">ปรึกษาจัดแพ็กเกจเฉพาะงาน →</a></div><div class="filters package-filters" id="packageFilters"></div><div class="packages" id="packageGrid"></div><p class="packnote">ราคาและจำนวนเป็นข้อมูลจำลอง ไม่ใช่ราคาเสนอขายจริง · ค่าขนส่ง ทีมติดตั้ง และระยะเวลาเช่าต้องประเมินตามรายละเอียดงาน</p></div></section>
-<section id="portfolio" class="section alt"><div class="wrap"><div class="section-head"><div><span class="eyebrow">05 / EVENT SHOWCASE</span><h2>ตัวอย่างผลงานจัดอีเวนต์</h2><p>พื้นที่สำหรับภาพงานจริง แยกตามประเภทงาน</p></div><div class="filters" id="portfolioFilters"></div></div><div class="showcase-grid" id="portfolioGrid"></div></div></section>
-<section class="section" id="how"><div class="wrap"><div class="section-head"><div><span class="eyebrow">06 / HOW IT WORKS</span><h2>ขั้นตอนการเช่าอุปกรณ์</h2><p>เส้นทางการใช้งานตั้งแต่ค้นหาอุปกรณ์จนถึงวันจัดงาน</p></div></div><div class="steps"><div class="step"><b>01</b><h3>เลือกอุปกรณ์หรือแพ็กเกจ</h3><p>เลือกประเภทงาน หมวดอุปกรณ์ และจำนวนที่ต้องการ</p></div><div class="step"><b>02</b><h3>ส่งรายละเอียดงาน</h3><p>แจ้งวันที่ สถานที่ จำนวนผู้ร่วมงาน เพื่อประเมินราคา</p></div><div class="step"><b>03</b><h3>ยืนยันใบเสนอราคา</h3><p>เจ้าหน้าที่ตรวจสอบคิวและสรุปรายการก่อนยืนยัน</p></div><div class="step"><b>04</b><h3>จัดส่งและติดตั้ง</h3><p>ประสานงานขนส่ง ติดตั้ง และรับคืนตามข้อตกลง</p></div></div></div></section>
-<section class="section alt" id="contact"><div class="wrap"><div class="section-head"><div><span class="eyebrow">07 / REQUEST A QUOTATION</span><h2>ขอใบเสนอราคา / ปรึกษาจัดงาน</h2><p>ส่งรายการเช่าที่เลือกพร้อมข้อมูลอีเวนต์</p></div></div><div class="quote-layout"><div><div class="quote-panel"><div class="quote-summary-head"><h3>รายการที่เลือก</h3><button class="btn small" id="clearQuote">ล้างรายการ</button></div><div id="inlineQuote"></div><div class="total"><span>ยอดประมาณการ</span><span id="inlineTotal">฿0</span></div><p class="form-note">ยอดตัวอย่างยังไม่รวมจำนวนวัน ค่าขนส่ง ติดตั้ง ภาษี หรือค่าใช้จ่ายเพิ่มเติม</p></div><div class="contact-block"><b>ช่องทางติดต่อบริษัท (ตัวอย่าง)</b><p>โทรศัพท์: 0X-XXX-XXXX · LINE: @eventrental</p></div></div><form class="quote-panel" id="quoteForm"><h3 style="margin-bottom:16px">ข้อมูลสำหรับติดต่อและจัดงาน</h3><div class="form-grid"><label>ชื่อ / ชื่อบริษัท *<input name="customer" required placeholder="ชื่อผู้ติดต่อ"></label><label>เบอร์โทรศัพท์ / LINE *<input name="contact" required placeholder="ช่องทางติดต่อ"></label><label>ประเภทงาน *<select name="event" id="eventSelect" required><option value="">เลือกประเภทงาน</option></select></label><label>จำนวนผู้ร่วมงาน<input name="guests" type="number" min="1" placeholder="เช่น 100"></label><label>วันจัดงาน *<input name="date" type="date" required></label><label>จำนวนวันเช่า<input name="days" type="number" value="1" min="1" max="365"></label><label class="full">สถานที่จัดงาน *<input name="venue" required placeholder="ชื่อสถานที่ / จังหวัด"></label><label class="full">รายละเอียดเพิ่มเติม<textarea name="note" placeholder="เวลาเริ่มงาน รูปแบบงาน งบประมาณ หรืออุปกรณ์เพิ่มเติม"></textarea></label><button class="btn primary full" type="submit">สร้างสรุปคำขอใบเสนอราคา →</button></div><p class="form-note">โหมดทดลอง: ข้อมูลไม่ถูกส่งไปยังบริษัทหรือฐานข้อมูล</p></form></div></div></section>
-</main><footer class="footer"><div class="wrap foot-inner"><div><b>EVENT RENTAL</b> <span>· EQUIPMENT & EVENTS</span></div><span>WIREFRAME / MOCKUP · ไม่มีการจองหรือชำระเงินจริง</span><a href="#home">กลับด้านบน ↑</a></div></footer>
-<dialog id="detailDialog"><div class="modal-header"><h3 id="detailTitle">รายละเอียด</h3><button class="close" data-close="detailDialog" aria-label="ปิด">×</button></div><div class="modal-content" id="detailContent"></div></dialog>
-<dialog id="quoteDrawer" class="drawer"><div class="modal-header"><h3>รายการอุปกรณ์และแพ็กเกจ</h3><button class="close" data-close="quoteDrawer" aria-label="ปิด">×</button></div><div class="modal-content"><div id="drawerItems"></div><div class="total"><span>ยอดประมาณการ</span><span id="drawerTotal">฿0</span></div><p class="form-note">ข้อมูลจำลอง · ราคาอุปกรณ์ต่อวัน / ราคาแพ็กเกจต่อชุด</p><div class="actions"><button class="btn primary" id="toForm">กรอกรายละเอียดงาน →</button><button class="btn" data-close="quoteDrawer">เลือกต่อ</button></div></div></dialog>
-<dialog id="resultDialog"><div class="modal-header"><h3>สรุปคำขอใบเสนอราคา (ทดลอง)</h3><button class="close" data-close="resultDialog" aria-label="ปิด">×</button></div><div class="modal-content"><p class="notice">สร้างสรุปบนเบราว์เซอร์เท่านั้น ยังไม่ได้ส่งข้อมูลหรือติดต่อบริษัท</p><pre id="resultText" style="white-space:pre-wrap;font-family:inherit;font-size:13px;line-height:1.7;background:#f4f4f4;padding:14px;border:1px solid #ddd;border-radius:5px;overflow-wrap:anywhere"></pre><div class="actions"><button id="saveRequest" class="btn primary">บันทึกสรุป .txt</button><button class="btn" data-close="resultDialog">ปิด</button></div></div></dialog><div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <section class="hero" id="home">
+        <div class="wrap hero-grid">
+            <div>
+                <span class="eyebrow">01 / HERO BANNER</span>
+                    <h1 id="heroTitle">ทุกอุปกรณ์<br>สำหรับทุกงานอีเวนต์</h1>
+                    <p id="heroDesc">บริการให้เช่าอุปกรณ์จัดงาน เฟอร์นิเจอร์ เวที ระบบแสงเสียง และโครงสร้าง พร้อมแพ็กเกจครบชุดสำหรับงานทุกประเภท</p>
+                    <div class="actions">
+                        <a class="btn primary" href="#categories">เลือกอุปกรณ์เช่า →</a>
+                        <a class="btn" href="#packages">ดูแพ็กเกจงาน</a>
+                    </div>
+            </div>
+            <div>
+                <div class="placeholder hero-img" id="heroImage"></div>
+                    <div class="slide-meta">
+                        <div class="dots" id="heroDots"></div>
+                    <div>
+                        <button class="arrow" id="heroPrev" aria-label="สไลด์ก่อนหน้า">‹</button>
+                        <button class="arrow" id="heroNext" aria-label="สไลด์ถัดไป">›</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="section">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">02 / EQUIPMENT CATEGORY</span>
+                        <h2>เลือกตามหมวดอุปกรณ์</h2>
+                        <p>จัดกลุ่มตามประเภทอุปกรณ์ เพื่อค้นหาสิ่งที่ต้องการได้ง่าย</p>
+                    </div>
+                    
+                    <a class="btn" href="#catalog" id="allCategory">ดูอุปกรณ์ทั้งหมด →</a>
+                </div>
+                <div id="categoryGrid" class="catgrid"></div>
+            </div>
+    </section>
+    
+    <section id="catalog" class="section alt">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">03 / RENTAL CATALOG</span>
+                        <h2>แคตตาล็อกอุปกรณ์เช่า</h2>
+                        <p>ค้นหาอุปกรณ์ เลือกจำนวน และเพิ่มรายการเพื่อขอใบเสนอราคา</p>
+                </div>
+                
+                <span class="subtle">ราคาตัวอย่าง / วัน</span>
+            </div>
+            
+            <div class="toolbar">
+                <div class="filters" id="catalogFilters"></div>
+                <div class="search">
+                    <input id="search" type="search" placeholder="ค้นหาชื่ออุปกรณ์..." aria-label="ค้นหาอุปกรณ์">
+                    <select id="sort" aria-label="เรียงลำดับ">
+                        <option value="default">เรียงตามแนะนำ</option>
+                        <option value="asc">ราคา ต่ำ → สูง</option>
+                        <option value="desc">ราคา สูง → ต่ำ</option>
+                    </select>
+                </div>
+            </div>
+            
+            <p class="countline" id="productCount" aria-live="polite"></p>
+            
+            <div class="catalog-grid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <section id="packages" class="section">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">04 / EVENT PACKAGES</span>
+                        <h2>แพ็กเกจตามประเภทงานอีเวนต์</h2>
+                        <p>เลือกชุดอุปกรณ์ที่จัดไว้สำหรับงานแต่ละประเภท ปรับเพิ่มรายการได้</p>
+                </div>
+                
+                <a class="btn" href="#contact">ปรึกษาจัดแพ็กเกจเฉพาะงาน →</a>
+            </div>
+            
+            <div class="filters package-filters" id="packageFilters"></div>
+            <div class="packages" id="packageGrid"></div>
+            
+            <p class="packnote">ราคาและจำนวนเป็นข้อมูลจำลอง ไม่ใช่ราคาเสนอขายจริง · ค่าขนส่ง ทีมติดตั้ง และระยะเวลาเช่าต้องประเมินตามรายละเอียดงาน</p>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section alt">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">05 / EVENT SHOWCASE</span>
+                    <h2>ตัวอย่างผลงานจัดอีเวนต์</h2>
+                    <p>พื้นที่สำหรับภาพงานจริง แยกตามประเภทงาน</p>
+                </div>
+                
+                <div class="filters" id="portfolioFilters"></div>
+            </div>
+            
+            <div class="showcase-grid" id="portfolioGrid"></div>
+        </div>
+    </section>
+
+    <section class="section" id="how">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">06 / HOW IT WORKS</span>
+                    <h2>ขั้นตอนการเช่าอุปกรณ์</h2>
+                    <p>เส้นทางการใช้งานตั้งแต่ค้นหาอุปกรณ์จนถึงวันจัดงาน</p>
+                </div>
+            </div>
+            
+            <div class="steps">
+                <div class="step">
+                    <b>01</b>
+                    <h3>เลือกอุปกรณ์หรือแพ็กเกจ</h3>
+                    <p>เลือกประเภทงาน หมวดอุปกรณ์ และจำนวนที่ต้องการ</p>
+                </div>
+                
+                <div class="step">
+                    <b>02</b>
+                    <h3>ส่งรายละเอียดงาน</h3>
+                    <p>แจ้งวันที่ สถานที่ จำนวนผู้ร่วมงาน เพื่อประเมินราคา</p>
+                </div>
+                
+                <div class="step">
+                    <b>03</b>
+                    <h3>ยืนยันใบเสนอราคา</h3>
+                    <p>เจ้าหน้าที่ตรวจสอบคิวและสรุปรายการก่อนยืนยัน</p>
+                </div>
+                
+                <div class="step">
+                    <b>04</b>
+                    <h3>จัดส่งและติดตั้ง</h3>
+                    <p>ประสานงานขนส่ง ติดตั้ง และรับคืนตามข้อตกลง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt" id="contact">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">07 / REQUEST A QUOTATION</span>
+                    <h2>ขอใบเสนอราคา / ปรึกษาจัดงาน</h2>
+                    <p>ส่งรายการเช่าที่เลือกพร้อมข้อมูลอีเวนต์</p>
+                </div>
+            </div>
+            
+            <div class="quote-layout">
+                <div>
+                    <div class="quote-panel">
+                        <div class="quote-summary-head">
+                            <h3>รายการที่เลือก</h3>
+                            <button class="btn small" id="clearQuote">ล้างรายการ</button>
+                        </div>
+                        
+                        <div id="inlineQuote"></div>
+
+                        <div class="total">
+                            <span>ยอดประมาณการ</span>
+                            <span id="inlineTotal">฿0</span>
+                        </div>
+                        
+                        <p class="form-note">ยอดตัวอย่างยังไม่รวมจำนวนวัน ค่าขนส่ง ติดตั้ง ภาษี หรือค่าใช้จ่ายเพิ่มเติม</p>                    
+                    </div>
+                    
+                    <div class="contact-block">
+                        <b>ช่องทางติดต่อบริษัท (ตัวอย่าง)</b>
+                        <p>โทรศัพท์: 0X-XXX-XXXX · LINE: @eventrental</p>
+                    </div>
+                
+                </div>
+                
+                <form class="quote-panel" id="quoteForm">
+                    <h3 style="margin-bottom:16px">ข้อมูลสำหรับติดต่อและจัดงาน</h3>
+                    <div class="form-grid">
+                        <label>ชื่อ / ชื่อบริษัท *<input name="customer" required placeholder="ชื่อผู้ติดต่อ"></label>
+                        <label>เบอร์โทรศัพท์ / LINE *<input name="contact" required placeholder="ช่องทางติดต่อ"></label>
+                        <label>ประเภทงาน *
+                            <select name="event" id="eventSelect" required>
+                                <option value="">เลือกประเภทงาน</option>
+                            </select>
+                        </label>
+                        
+                        <label>จำนวนผู้ร่วมงาน<input name="guests" type="number" min="1" placeholder="เช่น 100"></label>
+                        <label>วันจัดงาน *<input name="date" type="date" required></label>
+                        <label>จำนวนวันเช่า<input name="days" type="number" value="1" min="1" max="365"></label>
+                        <label class="full">สถานที่จัดงาน *<input name="venue" required placeholder="ชื่อสถานที่ / จังหวัด"></label>
+                        <label class="full">รายละเอียดเพิ่มเติม<textarea name="note" placeholder="เวลาเริ่มงาน รูปแบบงาน งบประมาณ หรืออุปกรณ์เพิ่มเติม"></textarea></label>
+                        <button class="btn primary full" type="submit">สร้างสรุปคำขอใบเสนอราคา →</button>
+                    </div>
+                    
+                    <p class="form-note">โหมดทดลอง: ข้อมูลไม่ถูกส่งไปยังบริษัทหรือฐานข้อมูล</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="wrap foot-inner">
+        <div>
+            <b>EVENT RENTAL</b>
+            <span>· EQUIPMENT & EVENTS</span>
+        </div>
+        
+        <span>WIREFRAME / MOCKUP · ไม่มีการจองหรือชำระเงินจริง</span>
+        <a href="#home">กลับด้านบน ↑</a>
+    </div>
+</footer>
+
+<dialog id="detailDialog">
+    <div class="modal-header">
+        <h3 id="detailTitle">รายละเอียด</h3>
+        <button class="close" data-close="detailDialog" aria-label="ปิด">×</button>
+    </div>
+    
+    <div class="modal-content" id="detailContent"></div>
+</dialog>
+
+<dialog id="quoteDrawer" class="drawer">
+    <div class="modal-header">
+        <h3>รายการอุปกรณ์และแพ็กเกจ</h3>
+        <button class="close" data-close="quoteDrawer" aria-label="ปิด">×</button>
+    </div>
+    
+    <div class="modal-content">
+        <div id="drawerItems"></div>
+        <div class="total">
+            <span>ยอดประมาณการ</span>
+            <span id="drawerTotal">฿0</span>
+        </div>
+        <p class="form-note">ข้อมูลจำลอง · ราคาอุปกรณ์ต่อวัน / ราคาแพ็กเกจต่อชุด</p>
+        
+        <div class="actions">
+            <button class="btn primary" id="toForm">กรอกรายละเอียดงาน →</button>
+            <button class="btn" data-close="quoteDrawer">เลือกต่อ</button>
+        </div>
+    </div>
+</dialog>
+
+<dialog id="resultDialog">
+    <div class="modal-header">
+        <h3>สรุปคำขอใบเสนอราคา (ทดลอง)</h3>
+        <button class="close" data-close="resultDialog" aria-label="ปิด">×</button>
+    </div>
+    
+    <div class="modal-content">
+        <p class="notice">สร้างสรุปบนเบราว์เซอร์เท่านั้น ยังไม่ได้ส่งข้อมูลหรือติดต่อบริษัท</p>
+        <pre id="resultText" style="white-space:pre-wrap;font-family:inherit;
+        font-size:13px;line-height:1.7;background:#f4f4f4;padding:14px;
+        border:1px solid #ddd;border-radius:5px;overflow-wrap:anywhere"></pre>
+        
+        <div class="actions">
+            <button id="saveRequest" class="btn primary">บันทึกสรุป .txt</button>
+            <button class="btn" data-close="resultDialog">ปิด</button>
+        </div>
+    </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 'use strict';
 const cats=[{id:'furniture',name:'เฟอร์นิเจอร์',en:'FURNITURE'},{id:'stage',name:'เวทีและฉาก',en:'STAGE & BACKDROP'},{id:'av',name:'แสง เสียง และภาพ',en:'LIGHT / SOUND / AV'},{id:'structure',name:'เต็นท์และโครงสร้าง',en:'TENTS & STRUCTURES'},{id:'decor',name:'อุปกรณ์ตกแต่ง',en:'DECORATION'},{id:'utility',name:'อุปกรณ์สนับสนุน',en:'EVENT UTILITIES'}];
