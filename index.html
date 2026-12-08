@@ -2,12 +2,12 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EVENT RENTAL — Website Wireframe</title>
+<title>EVENT RENTAL — เช่าอุปกรณ์และจัดงานอีเวนต์ (Demo)</title>
 <link rel="stylesheet" href="./assets/styles.css">
 </head>
 <body>
-<div class="topline">WIREFRAME PROTOTYPE · MOCK DATA / ข้อมูลจำลองเพื่อออกแบบเว็บไซต์</div>
-<header class="header"><div class="wrap nav"><a class="brand" href="#home"><div class="logo">LOGO</div><div><b>EVENT RENTAL</b><small>EQUIPMENT & EVENTS</small></div></a><nav class="links" id="nav"><a href="#home">หน้าแรก</a><a href="#categories">หมวดอุปกรณ์</a><a href="#catalog">แคตตาล็อก</a><a href="#packages">แพ็กเกจงาน</a><a href="#portfolio">ผลงาน</a><a href="#contact">ติดต่อเรา</a></nav><div class="nav-actions"><button class="btn primary" id="openQuote">รายการเช่า <span class="counter" id="quoteCount">0</span></button><button class="btn menu" id="menu" aria-label="เปิดเมนู" aria-expanded="false">☰</button></div></div></header>
+<div class="topline">DEMO SHOWROOM · อุปกรณ์ครบ จบทุกงาน · ข้อมูลและผลงานทั้งหมดเป็นตัวอย่าง</div>
+<header class="header"><div class="wrap nav"><a class="brand" href="#home"><div class="logo" aria-label="Event Rental">ER<span>●</span></div><div><b>EVENT RENTAL</b><small>EQUIPMENT & EVENTS</small></div></a><nav class="links" id="nav"><a href="#home">หน้าแรก</a><a href="#categories">หมวดอุปกรณ์</a><a href="#catalog">แคตตาล็อก</a><a href="#packages">แพ็กเกจงาน</a><a href="#portfolio">ผลงาน</a><a href="#contact">ติดต่อเรา</a></nav><div class="nav-actions"><button class="btn primary" id="openQuote">รายการเช่า <span class="counter" id="quoteCount">0</span></button><button class="btn menu" id="menu" aria-label="เปิดเมนู" aria-expanded="false">☰</button></div></div></header>
 <main>
 
     <section class="hero" id="home">
@@ -104,7 +104,7 @@
                 <div>
                     <span class="eyebrow">05 / EVENT SHOWCASE</span>
                     <h2>ตัวอย่างผลงานจัดอีเวนต์</h2>
-                    <p>พื้นที่สำหรับภาพงานจริง แยกตามประเภทงาน</p>
+                    <p>ไอเดียการจัดงาน 6 รูปแบบ · เรื่องราวสมมติพร้อมภาพบรรยากาศประกอบ</p>
                 </div>
                 
                 <div class="filters" id="portfolioFilters"></div>
@@ -182,13 +182,13 @@
                     
                     <div class="contact-block">
                         <b>ช่องทางติดต่อบริษัท (ตัวอย่าง)</b>
-                        <p>โทรศัพท์: 0X-XXX-XXXX · LINE: @eventrental</p>
+                        <p>บริษัท อีเวนต์ เรนทัล สตูดิโอ (สมมติ)<br>โทรศัพท์ตัวอย่าง: 02-000-0000<br>อีเมล: hello@eventrental.example<br>LINE ตัวอย่าง: @eventrental-demo<br>99 ถนนอีเวนต์ แขวงตัวอย่าง กรุงเทพฯ 10000 (ที่อยู่สมมติ)<br>จันทร์–เสาร์ 09:00–18:00 น.<br>พื้นที่บริการตัวอย่าง: กรุงเทพฯ นนทบุรี ปทุมธานี และสมุทรปราการ</p>
                     </div>
                 
                 </div>
                 
                 <form class="quote-panel" id="quoteForm">
-                    <h3 style="margin-bottom:16px">ข้อมูลสำหรับติดต่อและจัดงาน</h3>
+                    <h3 style="margin-bottom:16px">ข้อมูลสำหรับติดต่อและจัดงาน</h3><button class="btn small demo-fill" type="button" id="fillDemo">ทดลองกรอกข้อมูลตัวอย่าง</button>
                     <div class="form-grid">
                         <label>ชื่อ / ชื่อบริษัท *<input name="customer" required placeholder="ชื่อผู้ติดต่อ"></label>
                         <label>เบอร์โทรศัพท์ / LINE *<input name="contact" required placeholder="ช่องทางติดต่อ"></label>
@@ -221,10 +221,10 @@
             <span>· EQUIPMENT & EVENTS</span>
         </div>
         
-        <span>WIREFRAME / MOCKUP · ไม่มีการจองหรือชำระเงินจริง</span>
+        <span>© 2026 EVENT RENTAL DEMO · ไม่มีการจองหรือชำระเงินจริง</span>
         <a href="#home">กลับด้านบน ↑</a>
     </div>
-</footer>
+<div class="wrap photo-credits">ภาพบรรยากาศประกอบ: <a href="https://unsplash.com/photos/NDNh2Vx2c_w" target="_blank" rel="noopener noreferrer">Adrien Olichon</a> · <a href="https://unsplash.com/photos/j1EOu_UnXNs" target="_blank" rel="noopener noreferrer">Jacques Dillies</a> · <a href="https://unsplash.com/photos/3g7aFABaRo8" target="_blank" rel="noopener noreferrer">Kouji Tsuru / Unsplash</a> · ภาพสินค้าเป็นภาพวาดประกอบ ไม่ใช่ภาพสินค้าจริง</div></footer>
 
 <dialog id="detailDialog">
     <div class="modal-header">
@@ -291,22 +291,30 @@ const packages=[
  ['p05','party','Party & Gala',24900,'ชุดงานเลี้ยงบริษัท งานปีใหม่ และปาร์ตี้',['โต๊ะกลม 10 ตัว + เก้าอี้ 100 ตัว','ชุดโซฟารับรอง 1 ชุด','ฉากถ่ายภาพ 1 ชุด','ระบบแสงและเสียงพื้นฐาน']],
  ['p06','outdoor','Outdoor Event',18900,'สำหรับงานเปิดตัวกลางแจ้งและกิจกรรมองค์กร',['เต็นท์ 3 × 3 ม. จำนวน 4 หลัง','โต๊ะ 4 ตัว + เก้าอี้ 20 ตัว','พัดลมไอเย็น 2 ตัว','เสากั้นทางเดิน 6 ตัว']]
 ].map(([id,cat,name,price,desc,items])=>({id,cat,name,price,desc,items,unit:'ชุด',type:'package'}));
-const showcases=eventTypes.map(([id,name],i)=>({id,name,desc:['สัมมนาองค์กร · เวที / แสงเสียง','พิธีและงานเลี้ยง · เฟอร์นิเจอร์ / ฉาก','บูธและพื้นที่จัดแสดง · โครงสร้าง','งานแสดงสด · เวที / จอ LED','งานเลี้ยงสังสรรค์ · โต๊ะ / ตกแต่ง','กิจกรรมกลางแจ้ง · เต็นท์ / อุปกรณ์'][i]}));
+const projectDetails=[["Future Together 2026","สัมมนาทีม Northstar Studio · กรุงเทพฯ · 100 คน · พฤศจิกายน 2569"],["The Garden Vows","พิธีแต่งงานในสวน · นครปฐม · 80 คน · ตุลาคม 2569"],["Local Makers Market","พื้นที่แสดงสินค้าแบรนด์สมมติ · กรุงเทพฯ · 12 บูธ · กันยายน 2569"],["Sunset Live Session","เวทีดนตรีกลางแจ้ง · ปทุมธานี · 250 คน · พฤศจิกายน 2569"],["A Night to Celebrate","งานเลี้ยงทีม Bright Collective · กรุงเทพฯ · 100 คน · ธันวาคม 2569"],["Green Weekend","กิจกรรมครอบครัวกลางแจ้ง · นนทบุรี · 120 คน · ตุลาคม 2569"]];
+const showcases=eventTypes.map(([id],i)=>({id,name:projectDetails[i][0],desc:projectDetails[i][1]}));
 const hero=[['ทุกอุปกรณ์<br>สำหรับทุกงานอีเวนต์','บริการให้เช่าอุปกรณ์จัดงาน เฟอร์นิเจอร์ เวที ระบบแสงเสียง และโครงสร้าง พร้อมแพ็กเกจครบชุดสำหรับงานทุกประเภท','HERO IMAGE / EVENT SETUP'],['แพ็กเกจพร้อมใช้<br>เลือกตามประเภทงาน','งานบริษัท งานแต่ง งานแสดงสินค้า คอนเสิร์ต และงานเลี้ยง เลือกชุดอุปกรณ์ที่เหมาะกับงานของคุณ','HERO IMAGE / EVENT PACKAGES'],['จัดงานง่ายขึ้น<br>ด้วยอุปกรณ์ครบชุด','เลือกสินค้าและแพ็กเกจ ส่งรายละเอียดงานเพื่อขอใบเสนอราคาในที่เดียว','HERO IMAGE / EQUIPMENT RENTAL']];
 const $=id=>document.getElementById(id), money=n=>'฿'+n.toLocaleString('th-TH');const catName=id=>cats.find(c=>c.id===id)?.name||'',eventName=id=>eventTypes.find(c=>c[0]===id)?.[1]||'';
-const graphic=label=>`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L100 100M100 0L0 100" stroke="#c4c4c4" stroke-width="1" vector-effect="non-scaling-stroke" fill="none"/></svg><span>${label}</span>`;const ph=label=>`<div class="placeholder" aria-hidden="true">${graphic(label)}</div>`;
+
+const eventPhotos={corporate:'photo-1762765685348-4bced247d12c',wedding:'photo-1775476793931-cb484f197760',exhibition:'photo-1761984336920-16c6b5e30f1a',concert:'photo-1761984336920-16c6b5e30f1a',party:'photo-1762765685348-4bced247d12c',outdoor:'photo-1775476793931-cb484f197760'};
+const categoryArt={furniture:'f03',stage:'s01',av:'a01',structure:'t01',decor:'d02',utility:'u02'};
+const photoUrl=type=>'https://images.unsplash.com/'+eventPhotos[type]+'?auto=format&fit=crop&w=1200&q=80';
+const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function picture(src,alt,eager=false){return '<img src="'+src+'" alt="'+esc(alt)+'" loading="'+(eager?'eager':'lazy')+'" decoding="async" width="520" height="350"'+(eager?' fetchpriority="high"':'')+'>'}
+function ph(id){const p=products.find(p=>p.id===id), pack=packages.find(p=>p.id===id), cat=cats.find(c=>c.id===id);const type=pack?.cat||id;const src=p?'./assets/images/'+id+'.svg':cat?'./assets/images/'+categoryArt[id]+'.svg':photoUrl(type);return '<div class="placeholder">'+picture(src,p?.name||cat?.name||'ภาพบรรยากาศประกอบ '+eventName(type))+'</div>'}
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&!e.target.dataset.fallback){e.target.dataset.fallback='true';e.target.src='./assets/images/t01.svg';e.target.alt+=' (ภาพประกอบสำรอง)'}},true);
 let activeCat='all',activePackage='all',activePortfolio='all',heroIndex=0,quote=new Map(),toastTimer,requestText='';
-function slide(i){heroIndex=(i+hero.length)%hero.length;$('heroTitle').innerHTML=hero[heroIndex][0];$('heroDesc').textContent=hero[heroIndex][1];$('heroImage').innerHTML=graphic(hero[heroIndex][2]);$('heroDots').innerHTML=hero.map((_,n)=>`<button class="dot ${n===heroIndex?'active':''}" data-slide="${n}" aria-label="สไลด์ ${n+1}" aria-pressed="${n===heroIndex}"></button>`).join('')}
+function slide(i){heroIndex=(i+hero.length)%hero.length;$('heroTitle').innerHTML=hero[heroIndex][0];$('heroDesc').textContent=hero[heroIndex][1];$('heroImage').innerHTML=picture(photoUrl(['corporate','wedding','outdoor'][heroIndex]),['บรรยากาศงานเลี้ยงและสัมมนา','โต๊ะจัดเลี้ยงภายในเต็นท์งานแต่ง','พื้นที่งานอีเวนต์กลางแจ้ง'][heroIndex],true);$('heroDots').innerHTML=hero.map((_,n)=>`<button class="dot ${n===heroIndex?'active':''}" data-slide="${n}" aria-label="สไลด์ ${n+1}" aria-pressed="${n===heroIndex}"></button>`).join('')}
 function chips(el,items,active,attr){$(el).innerHTML=[['all','ทั้งหมด'],...items].map(([id,name])=>`<button class="chip ${id===active?'active':''}" data-${attr}="${id}" aria-pressed="${id===active}">${name}</button>`).join('')}
-function categories(){ $('categoryGrid').innerHTML=cats.map(c=>`<button class="cat ${activeCat===c.id?'active':''}" data-category="${c.id}" aria-pressed="${activeCat===c.id}">${ph(c.en)}<strong>${c.name}</strong><small>${products.filter(p=>p.cat===c.id).length} รายการตัวอย่าง →</small></button>`).join('') }
-function catalog(){chips('catalogFilters',cats.map(c=>[c.id,c.name]),activeCat,'filter');categories();const q=$('search').value.trim().toLowerCase();let list=products.filter(p=>(activeCat==='all'||p.cat===activeCat)&&(!q||[p.name,p.desc,catName(p.cat),p.id].join(' ').toLowerCase().includes(q)));if($('sort').value==='asc')list.sort((a,b)=>a.price-b.price);if($('sort').value==='desc')list.sort((a,b)=>b.price-a.price);$('productCount').textContent=`พบ ${list.length} รายการ · ข้อมูลจำลอง`;$('productGrid').innerHTML=list.length?list.map(p=>`<article class="card">${ph('PRODUCT IMAGE / '+p.id.toUpperCase())}<div class="card-body"><span class="tag">${catName(p.cat)}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="price">${money(p.price)} <small>/ ${p.unit} / วัน</small></div><div class="bottom"><button class="btn small" data-detail="${p.id}">รายละเอียด</button><button class="btn primary small" data-add="${p.id}">+ เพิ่มรายการ</button></div></div></article>`).join(''):'<div class="empty">ไม่พบอุปกรณ์ตามเงื่อนไข <button class="btn small" id="resetSearch">ล้างตัวกรอง</button></div>'}
-function packageRender(){chips('packageFilters',eventTypes,activePackage,'package');$('packageGrid').innerHTML=packages.filter(p=>activePackage==='all'||p.cat===activePackage).map(p=>`<article class="card package ${p.id==='p01'?'recommended':''}">${ph('EVENT IMAGE / '+p.id.toUpperCase())}<div class="card-body"><span class="tag">${eventName(p.cat)}${p.id==='p01'?' · แนะนำ':''}</span><h3>${p.name}</h3><p class="desc">${p.desc}</p><div class="price">${money(p.price)} <small>/ ชุด</small></div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><button class="btn primary" data-add="${p.id}">เลือกแพ็กเกจนี้</button></div></article>`).join('')}
-function portfolio(){chips('portfolioFilters',eventTypes,activePortfolio,'portfolio');$('portfolioGrid').innerHTML=showcases.filter(p=>activePortfolio==='all'||p.id===activePortfolio).map(p=>`<article class="card">${ph('PROJECT IMAGE / '+p.id.toUpperCase())}<div class="card-body"><h3>${p.name}</h3><p>${p.desc}</p><button class="btn small" data-showpackage="${p.id}">ดูแพ็กเกจที่เกี่ยวข้อง →</button></div></article>`).join('')}
+function categories(){ $('categoryGrid').innerHTML=cats.map(c=>`<button class="cat ${activeCat===c.id?'active':''}" data-category="${c.id}" aria-pressed="${activeCat===c.id}">${ph(c.id)}<strong>${c.name}</strong><small>${products.filter(p=>p.cat===c.id).length} รายการตัวอย่าง →</small></button>`).join('') }
+function catalog(){chips('catalogFilters',cats.map(c=>[c.id,c.name]),activeCat,'filter');categories();const q=$('search').value.trim().toLowerCase();let list=products.filter(p=>(activeCat==='all'||p.cat===activeCat)&&(!q||[p.name,p.desc,catName(p.cat),p.id].join(' ').toLowerCase().includes(q)));if($('sort').value==='asc')list.sort((a,b)=>a.price-b.price);if($('sort').value==='desc')list.sort((a,b)=>b.price-a.price);$('productCount').textContent=`พบ ${list.length} รายการ · ข้อมูลจำลอง`;$('productGrid').innerHTML=list.length?list.map(p=>`<article class="card">${ph(p.id)}<div class="card-body"><span class="tag">${catName(p.cat)}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="price">${money(p.price)} <small>/ ${p.unit} / วัน</small></div><div class="bottom"><button class="btn small" data-detail="${p.id}">รายละเอียด</button><button class="btn primary small" data-add="${p.id}">+ เพิ่มรายการ</button></div></div></article>`).join(''):'<div class="empty">ไม่พบอุปกรณ์ตามเงื่อนไข <button class="btn small" id="resetSearch">ล้างตัวกรอง</button></div>'}
+function packageRender(){chips('packageFilters',eventTypes,activePackage,'package');$('packageGrid').innerHTML=packages.filter(p=>activePackage==='all'||p.cat===activePackage).map(p=>`<article class="card package ${p.id==='p01'?'recommended':''}">${ph(p.id)}<div class="card-body"><span class="tag">${eventName(p.cat)}${p.id==='p01'?' · แนะนำ':''}</span><h3>${p.name}</h3><p class="desc">${p.desc}</p><div class="price">${money(p.price)} <small>/ ชุด</small></div><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><button class="btn primary" data-add="${p.id}">เลือกแพ็กเกจนี้</button></div></article>`).join('')}
+function portfolio(){chips('portfolioFilters',eventTypes,activePortfolio,'portfolio');$('portfolioGrid').innerHTML=showcases.filter(p=>activePortfolio==='all'||p.id===activePortfolio).map(p=>`<article class="card">${ph(p.id)}<div class="card-body"><h3>${p.name}</h3><p>${p.desc}</p><button class="btn small" data-showpackage="${p.id}">ดูแพ็กเกจที่เกี่ยวข้อง →</button></div></article>`).join('')}
 const find=id=>[...products,...packages].find(p=>p.id===id);
 function notify(msg){$('toast').textContent=msg;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2200)}
 function add(id){const p=find(id);if(!p)return;quote.set(id,(quote.get(id)||0)+1);if(p.type==='package')$('eventSelect').value=p.cat;updateQuote();notify('เพิ่ม '+p.name+' ในรายการเช่าแล้ว')}
 function updateQuote(){let sum=0,count=0;let html='';for(const [id,n] of quote){const p=find(id);if(!p)continue;sum+=p.price*n;count+=n;html+=`<div class="quote-row"><div><strong>${p.name}</strong><small>${money(p.price)} / ${p.unit} ${p.type==='equipment'?'/ วัน':''} · ${money(p.price*n)}</small></div><div class="qty"><button data-qty="${id}" data-change="-1" aria-label="ลดจำนวน ${p.name}">−</button><span>${n}</span><button data-qty="${id}" data-change="1" aria-label="เพิ่มจำนวน ${p.name}">+</button><button class="remove" data-remove="${id}" aria-label="ลบ ${p.name}">ลบ</button></div></div>`}const empty='<p class="notice">ยังไม่มีรายการ เลือกอุปกรณ์หรือแพ็กเกจจากแคตตาล็อกได้เลย</p>';$('inlineQuote').innerHTML=html||empty;$('drawerItems').innerHTML=html||empty;$('inlineTotal').textContent=$('drawerTotal').textContent=money(sum);$('quoteCount').textContent=count;$('clearQuote').disabled=!quote.size}
-function detail(id){const p=find(id);if(!p)return;$('detailTitle').textContent=p.name;$('detailContent').innerHTML=ph('PRODUCT IMAGE / '+id.toUpperCase())+`<span class="tag">${catName(p.cat)}</span><p>${p.desc}</p><div class="price">${money(p.price)} <small>/ ${p.unit} / วัน</small></div><p class="notice">ข้อมูลจำลอง · ความพร้อมของอุปกรณ์ต้องตรวจสอบกับเจ้าหน้าที่</p><button class="btn primary" data-add="${id}">+ เพิ่มลงรายการเช่า</button>`;$('detailDialog').showModal()}
+function detail(id){const p=find(id);if(!p)return;$('detailTitle').textContent=p.name;$('detailContent').innerHTML=ph(id)+`<span class="tag">${catName(p.cat)}</span><p>${p.desc}</p><div class="price">${money(p.price)} <small>/ ${p.unit} / วัน</small></div><p class="notice">ข้อมูลจำลอง · ความพร้อมของอุปกรณ์ต้องตรวจสอบกับเจ้าหน้าที่</p><button class="btn primary" data-add="${id}">+ เพิ่มลงรายการเช่า</button>`;$('detailDialog').showModal()}
 function scrollToId(id){document.getElementById(id).scrollIntoView({behavior:'smooth'})}
 $('eventSelect').insertAdjacentHTML('beforeend',eventTypes.map(([id,name])=>`<option value="${id}">${name}</option>`).join(''));
 $('heroPrev').onclick=()=>slide(heroIndex-1);$('heroNext').onclick=()=>slide(heroIndex+1);$('search').oninput=catalog;$('sort').onchange=catalog;$('allCategory').onclick=()=>{activeCat='all';$('search').value='';catalog()};$('openQuote').onclick=()=>$('quoteDrawer').showModal();$('toForm').onclick=()=>{$('quoteDrawer').close();scrollToId('contact')};$('clearQuote').onclick=()=>{quote.clear();updateQuote();notify('ล้างรายการแล้ว')};$('menu').onclick=()=>{const open=$('nav').classList.toggle('open');$('menu').setAttribute('aria-expanded',open)};$('nav').onclick=e=>{if(e.target.closest('a')){$('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false')}};
@@ -314,6 +322,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 for(const dlg of document.querySelectorAll('dialog'))dlg.addEventListener('click',e=>{if(e.target===dlg){const r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()}});
 $('quoteForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget);const days=Math.max(1,Number(f.get('days'))||1);let lines=[],total=0;for(const [id,n] of quote){const p=find(id);const subtotal=p.price*n*(p.type==='equipment'?days:1);total+=subtotal;lines.push(`• ${p.name} × ${n} ${p.unit}${p.type==='equipment'?' × '+days+' วัน':''} = ${money(subtotal)}`)}requestText=['EVENT RENTAL — คำขอใบเสนอราคาจำลอง','ชื่อ: '+f.get('customer'),'ติดต่อ: '+f.get('contact'),'ประเภทงาน: '+eventName(f.get('event')),'ผู้ร่วมงาน: '+(f.get('guests')||'ไม่ระบุ'),'วันจัดงาน: '+f.get('date'),'วันเช่า: '+days,'สถานที่: '+f.get('venue'),'รายละเอียด: '+(f.get('note')||'-'),'','รายการเช่า:',...(lines.length?lines:['ยังไม่เลือกอุปกรณ์ / ขอคำปรึกษา']), '', 'ยอดประมาณการ: '+money(total),'* ข้อมูลและราคาเป็น Mock Data เท่านั้น ไม่ได้ส่งคำขอจริง'].join('\n');$('resultText').textContent=requestText;$('resultDialog').showModal()});
 $('saveRequest').onclick=()=>{const url=URL.createObjectURL(new Blob([requestText],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='Event_Rental_Quotation_Mock.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+$('fillDemo').onclick=()=>{const form=$('quoteForm');const demo={customer:'คุณนภา / บริษัท Northstar Studio (สมมติ)',contact:'demo@northstar.example',event:'corporate',guests:'100',date:'2027-02-20',days:'2',venue:'ห้องประชุม Garden Hall กรุงเทพฯ (สถานที่สมมติ)',note:'สัมมนาประจำปี 09:00–17:00 น. จัดเก้าอี้แบบ Classroom ต้องการติดตั้งก่อนวันงาน 1 วัน งบประมาณ 45,000 บาท'};for(const [key,value] of Object.entries(demo))form.elements.namedItem(key).value=value;quote=new Map([['p01',1],['f01',20],['a02',4]]);updateQuote();notify('เติมข้อมูลและรายการเช่าตัวอย่างแล้ว')};
 slide(0);catalog();packageRender();portfolio();updateQuote();
 </script>
 </body></html>

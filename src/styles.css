@@ -306,7 +306,7 @@ h3 {
 .chip {
   @apply bg-white;
   border:1px solid #d0d0d0;
-  border-radius:20px;
+  border-radius:8px;
   font-size:12px;
   padding:7px 14px;
   color:#555;
@@ -844,4 +844,13 @@ dialog::backdrop {
 }
 }
 
+}
+
+@layer components {
+.placeholder img { @apply block w-full h-full object-cover; }
+.logo { @apply relative font-bold; background:#244b40; color:#fff; border:0; border-radius:12px; font-size:19px; }
+.logo span { position:absolute; right:4px; bottom:0; color:#dfbb79; font-size:11px; }
+.demo-fill { margin-bottom:18px; }
+.photo-credits { padding-top:18px; font-size:11px; color:#ccc; }
+.photo-credits a { text-decoration:underline; }
 }
